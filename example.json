@@ -1,0 +1,129 @@
+{
+  "name": "Harbour Wheel Co-op",
+  "nodes": [
+    {
+      "id": "CBL-042",
+      "kind": "lot",
+      "title": "Brake cable housing",
+      "detail": "Supplier quality notice · inspect before release"
+    },
+    {
+      "id": "CBL-059",
+      "kind": "lot",
+      "title": "Brake cable housing",
+      "detail": "Comparison lot from the same supplier"
+    },
+    {
+      "id": "PAD-117",
+      "kind": "lot",
+      "title": "Brake pads",
+      "detail": "New delivery with no downstream records yet"
+    },
+    {
+      "id": "B-07",
+      "kind": "bin",
+      "title": "Counter stock",
+      "detail": "North workshop · Shelf B7"
+    },
+    {
+      "id": "B-19",
+      "kind": "bin",
+      "title": "Mobile van stock",
+      "detail": "East workshop · Van drawer 3"
+    },
+    {
+      "id": "KIT-14",
+      "kind": "kit",
+      "title": "Winter tune-up kit",
+      "detail": "Packed at North workshop"
+    },
+    {
+      "id": "KIT-21",
+      "kind": "kit",
+      "title": "Mobile repair refill",
+      "detail": "Packed at East workshop"
+    },
+    {
+      "id": "R-204",
+      "kind": "repair",
+      "title": "Blue commuter",
+      "detail": "North workshop · Pickup rack"
+    },
+    {
+      "id": "R-221",
+      "kind": "repair",
+      "title": "Cargo bike",
+      "detail": "North workshop · Released"
+    },
+    {
+      "id": "R-236",
+      "kind": "repair",
+      "title": "Folding bike",
+      "detail": "East workshop · Pickup rack"
+    },
+    {
+      "id": "R-247",
+      "kind": "repair",
+      "title": "City hybrid",
+      "detail": "East workshop · Pickup rack"
+    }
+  ],
+  "links": [
+    {
+      "from": "CBL-042",
+      "to": "B-07",
+      "kind": "stocked",
+      "state": "confirmed",
+      "record": "STK-398 · Lot code scanned into shelf B7"
+    },
+    {
+      "from": "CBL-042",
+      "to": "KIT-14",
+      "kind": "packed",
+      "state": "confirmed",
+      "record": "PK-082 · Packing sheet specifies lot CBL-042"
+    },
+    {
+      "from": "KIT-14",
+      "to": "R-204",
+      "kind": "fitted",
+      "state": "confirmed",
+      "record": "WO-204 · Mechanic logged kit KIT-14"
+    },
+    {
+      "from": "CBL-042",
+      "to": "R-221",
+      "kind": "fitted",
+      "state": "confirmed",
+      "record": "WO-221 · Mechanic scanned lot CBL-042 directly"
+    },
+    {
+      "from": "CBL-042",
+      "to": "KIT-21",
+      "kind": "packed",
+      "state": "unverified",
+      "record": "PK-098 · Lot handwritten and partly illegible"
+    },
+    {
+      "from": "KIT-21",
+      "to": "R-236",
+      "kind": "fitted",
+      "state": "confirmed",
+      "record": "WO-236 · Mechanic logged kit KIT-21"
+    },
+    {
+      "from": "CBL-059",
+      "to": "B-19",
+      "kind": "stocked",
+      "state": "confirmed",
+      "record": "STK-423 · Lot code scanned into van drawer"
+    },
+    {
+      "from": "CBL-059",
+      "to": "R-247",
+      "kind": "fitted",
+      "state": "confirmed",
+      "record": "WO-247 · Mechanic scanned lot CBL-059 directly"
+    }
+  ]
+}

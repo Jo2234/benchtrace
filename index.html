@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Trace a parts lot through stock, repair kits, and workshop tickets.">
+  <meta name="theme-color" content="#f6f4ee">
+  <title>Benchtrace | Parts lot tracing</title>
+  <script type="module" crossorigin src="./assets/index-DnNwWCUa.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BL7kd0VZ.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell mast-layout">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span> Benchtrace</a>
+      <span class="database"><span></span> Relate on-device</span>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="intro">
+      <div>
+        <p class="kicker">REPAIR CO-OP OPERATIONS</p>
+        <h1>Follow the lot.</h1>
+        <p class="subtitle">Trace parts from a supplier notice to the stock and repair tickets that need a closer look.</p>
+      </div>
+      <div class="data-tools">
+        <span class="dataset" id="dataset">Synthetic workshop dataset</span>
+        <div class="tool-links">
+          <button class="text-button" id="upload" type="button" disabled>Load JSON</button>
+          <button class="text-button" id="reset" type="button" hidden>Reset demo</button>
+          <a class="text-button" href="./example.json" download>Example JSON</a>
+        </div>
+        <input type="file" id="file" accept="application/json,.json" hidden>
+      </div>
+    </section>
+    <p id="message" role="status">Starting the Relate graph…</p>
+    <section id="workspace" aria-label="Lot trace workspace" hidden>
+      <div class="search-panel">
+        <div>
+          <label for="lot">Supplier lot</label>
+          <select id="lot"></select>
+        </div>
+        <p id="lot-note"></p>
+        <button id="export" type="button">Export trace <span aria-hidden="true">↓</span></button>
+      </div>
+      <div class="metrics" id="metrics" aria-live="polite"></div>
+      <div class="work-grid">
+        <section class="panel results-panel" aria-labelledby="trace-heading">
+          <header class="panel-head">
+            <div><h2 id="trace-heading">Trace results</h2><p>Pick a record to inspect its path.</p></div>
+          </header>
+          <div id="filters" class="filters" role="group" aria-label="Filter trace results">
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="confirmed" aria-pressed="false">Confirmed</button>
+            <button type="button" data-filter="review" aria-pressed="false">Needs review</button>
+          </div>
+          <ul class="results" id="results"></ul>
+        </section>
+        <section class="panel evidence-panel" aria-labelledby="evidence-heading" aria-live="polite">
+          <header class="panel-head"><div><h2 id="evidence-heading">Evidence trail</h2><p id="evidence-subtitle"></p></div></header>
+          <div id="evidence"></div>
+        </section>
+      </div>
+      <p class="scope">Results reflect the records in this dataset. An untraced item may still need inspection before release.</p>
+    </section>
+  </main>
+  <footer class="shell foot"><span>Benchtrace</span><span>Graph traversal runs in Relate WebAssembly.</span></footer>
+</body>
+</html>
